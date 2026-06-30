@@ -1,0 +1,7 @@
+#Variable: SST (Sea Surface Temperature) (deg C)
+#Data Source: OISST 24000 m (1/4-deg) daily sea surface dataset (NOAA)
+#Statistic (over region) Mean
+#Missing Value: -9999
+#Time Period: 1981-09-01 to 2026-02-14
+#Point (Lat,Lon): 37.1061N,76.1633W
+#Date(yyyy-mm-dd) SST (Sea Surface Temperature) (deg C)
